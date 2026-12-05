@@ -1,0 +1,211 @@
+{
+  "analysis": "error_position_profile (exploratory)",
+  "bootstrap": {
+    "interval": "percentile 95%",
+    "n_boot": 2000,
+    "seed": 0
+  },
+  "by_subset": {
+    "Algorithm-Generated": {
+      "error_position_fraction": {
+        "max": 1.0,
+        "mean": 0.44749307130259514,
+        "mean_ci95": [
+          0.40319971970269597,
+          0.4930198885109599
+        ],
+        "median": 0.4,
+        "median_ci95": [
+          0.3333333333333333,
+          0.4444444444444444
+        ],
+        "min": 0.1,
+        "n": 126,
+        "p25": 0.2,
+        "p75": 0.6
+      },
+      "length": {
+        "max": 10.0,
+        "mean": 8.722222222222221,
+        "mean_ci95": [
+          8.428571428571429,
+          9.0
+        ],
+        "median": 10.0,
+        "median_ci95": [
+          9.0,
+          10.0
+        ],
+        "min": 5.0,
+        "n": 126,
+        "p25": 7.0,
+        "p75": 10.0
+      },
+      "n": 126,
+      "n_error_at_first_step": 20,
+      "n_error_at_last_step": 1,
+      "share_error_at_first_step": 0.15873015873015872,
+      "share_error_at_last_step": 0.007936507936507936,
+      "share_error_in_first_half": 0.6587301587301587,
+      "top_mistake_agents": [
+        [
+          "Verification_Expert",
+          18
+        ],
+        [
+          "PythonDebugging_Expert",
+          7
+        ],
+        [
+          "DataAnalysis_Expert",
+          6
+        ],
+        [
+          "DataVerification_Expert",
+          5
+        ],
+        [
+          "Validation_Expert",
+          5
+        ]
+      ]
+    },
+    "Hand-Crafted": {
+      "error_position_fraction": {
+        "max": 1.0,
+        "mean": 0.45978261135083354,
+        "mean_ci95": [
+          0.3724977234070132,
+          0.5513918209125868
+        ],
+        "median": 0.3405797101449275,
+        "median_ci95": [
+          0.24835580570674584,
+          0.5852272727272727
+        ],
+        "min": 0.03125,
+        "n": 58,
+        "p25": 0.1769464105156724,
+        "p75": 0.7670454545454546
+      },
+      "length": {
+        "max": 129.0,
+        "mean": 50.60344827586207,
+        "mean_ci95": [
+          40.56810344827586,
+          61.19008620689655
+        ],
+        "median": 31.5,
+        "median_ci95": [
+          25.5,
+          51.0
+        ],
+        "min": 4.0,
+        "n": 58,
+        "p25": 19.0,
+        "p75": 79.75
+      },
+      "n": 58,
+      "n_error_at_first_step": 1,
+      "n_error_at_last_step": 7,
+      "share_error_at_first_step": 0.017241379310344827,
+      "share_error_at_last_step": 0.1206896551724138,
+      "share_error_in_first_half": 0.5862068965517241,
+      "top_mistake_agents": [
+        [
+          "WebSurfer",
+          31
+        ],
+        [
+          "Orchestrator",
+          18
+        ],
+        [
+          "Assistant",
+          4
+        ],
+        [
+          "FileSurfer",
+          3
+        ],
+        [
+          "Websurfer",
+          2
+        ]
+      ]
+    }
+  },
+  "caveat": "Exploratory descriptive statistic, not a pre-registered metric. error_position_fraction = t_error/length is NOT evidence onset and says nothing about pi, the observability ceiling, or H1-H4. Under assumption A (evidence cannot precede the error) it lower-bounds the evidence-onset fraction; A is not verified by this dataset.",
+  "n_failing": 184,
+  "n_onset_annotated": 0,
+  "n_success": 0,
+  "n_total": 184,
+  "n_with_dependency_records": 0,
+  "overall": {
+    "error_position_fraction": {
+      "max": 1.0,
+      "mean": 0.4513669480569311,
+      "mean_ci95": [
+        0.4110258848275832,
+        0.4922187397500905
+      ],
+      "median": 0.4,
+      "median_ci95": [
+        0.3333333333333333,
+        0.44802867383512546
+      ],
+      "min": 0.03125,
+      "n": 184,
+      "p25": 0.2,
+      "p75": 0.6708333333333333
+    },
+    "length": {
+      "max": 129.0,
+      "mean": 21.92391304347826,
+      "mean_ci95": [
+        17.73342391304348,
+        26.327038043478254
+      ],
+      "median": 10.0,
+      "median_ci95": [
+        10.0,
+        10.0
+      ],
+      "min": 4.0,
+      "n": 184,
+      "p25": 8.0,
+      "p75": 16.5
+    },
+    "n": 184,
+    "n_error_at_first_step": 21,
+    "n_error_at_last_step": 8,
+    "share_error_at_first_step": 0.11413043478260869,
+    "share_error_at_last_step": 0.043478260869565216,
+    "share_error_in_first_half": 0.6358695652173914,
+    "top_mistake_agents": [
+      [
+        "WebSurfer",
+        31
+      ],
+      [
+        "Verification_Expert",
+        18
+      ],
+      [
+        "Orchestrator",
+        18
+      ],
+      [
+        "PythonDebugging_Expert",
+        7
+      ],
+      [
+        "DataAnalysis_Expert",
+        6
+      ]
+    ]
+  },
+  "sources": [
+    "who_and_when"
+  ]
+}

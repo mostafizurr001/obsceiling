@@ -1,0 +1,87 @@
+{
+  "banner": null,
+  "config": {
+    "cut_frac": 0.5,
+    "min_n": 30,
+    "n_boot": 2000,
+    "n_perm": 1000,
+    "seed": 7,
+    "thresholds": {
+      "G1_p_min": 0.05,
+      "G1_rate_min": 0.15,
+      "G2_onset_shift_pp_min": 10.0,
+      "G3_delta_pi_min": 0.05,
+      "G5_delta_pi_min": 0.1,
+      "G5_overhead_max": 0.4
+    }
+  },
+  "gates": {
+    "G1": {
+      "detail": "E3 not_runnable: needs >= 30 instrumented trajectories with declared+actual dependency records; have 0 of 0 instrumented",
+      "status": "not_evaluated"
+    },
+    "G2": {
+      "detail": "E2 not_runnable: needs >= 30 tasks present in BOTH conditions; have 0 (baseline 184, instrumented 0)",
+      "status": "not_evaluated"
+    },
+    "G3": {
+      "detail": "E2 not_runnable: needs >= 30 tasks present in BOTH conditions; have 0 (baseline 184, instrumented 0)",
+      "status": "not_evaluated"
+    },
+    "G4": {
+      "detail": "Needs a frozen monitor producing per-prefix scores on both conditions. That harness is not part of this package, so H3 / G4 cannot be evaluated.",
+      "status": "not_evaluated"
+    },
+    "G5": {
+      "detail": "E5 not_runnable: needs >= 30 shared tasks with token counts in both conditions; have 0",
+      "status": "not_evaluated"
+    }
+  },
+  "provenance": {
+    "conditions": {
+      "baseline": 184,
+      "instrumented": 0,
+      "unassigned": 0
+    },
+    "n_total": 184,
+    "outcomes": {
+      "fail": 184
+    },
+    "simulated": false,
+    "sources": {
+      "who_and_when": 184
+    }
+  },
+  "stages": {
+    "E1": {
+      "metrics": {},
+      "reason": "184 of 184 baseline failing runs have NO onset annotation (status 'unknown'). Onset and pi cannot be inferred from t_evid, which is absent rather than 'hidden'.",
+      "status": "not_runnable"
+    },
+    "E2": {
+      "metrics": {},
+      "reason": "needs >= 30 tasks present in BOTH conditions; have 0 (baseline 184, instrumented 0)",
+      "status": "not_runnable"
+    },
+    "E3": {
+      "metrics": {},
+      "reason": "needs >= 30 instrumented trajectories with declared+actual dependency records; have 0 of 0 instrumented",
+      "status": "not_runnable"
+    },
+    "E4": {
+      "metrics": {},
+      "reason": "Needs a frozen monitor producing per-prefix scores on both conditions. That harness is not part of this package, so H3 / G4 cannot be evaluated.",
+      "status": "not_implemented"
+    },
+    "E5": {
+      "metrics": {},
+      "reason": "needs >= 30 shared tasks with token counts in both conditions; have 0",
+      "status": "not_runnable"
+    }
+  },
+  "verdict": {
+    "decision": "INCONCLUSIVE",
+    "detail": "gates not evaluated: G1, G2, G3, G4, G5. Absence of a fired gate is not a pass."
+  },
+  "version": "0.1.0"
+}

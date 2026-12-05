@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
+_to_delete/
+
+# third-party dataset downloads (fetched + checksum-verified by scripts/fetch_data.sh)
+data/raw/*
+!data/raw/.gitkeep

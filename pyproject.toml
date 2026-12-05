@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obsceiling"
+version = "0.1.0"
+description = "Is the observability ceiling of prefix failure monitors a controllable variable? Pre-registered measurement stack."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "scikit-learn>=1.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+obsceiling = "obsceiling.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-m 'not slow' -q"
+markers = [
+    "slow: runs the full 17-check validation suite (minutes)",
+    "realdata: needs data/raw/who_and_when (see scripts/fetch_data.sh)",
+]
